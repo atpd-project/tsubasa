@@ -94,8 +94,8 @@ the newest one can do.
 
 ## Community
 
-Questions and talk: <https://t.me/tsubasahub>. Releases: <https://t.me/tsubasafly>. Bugs:
-[issues](https://github.com/AFK-in-RL/tsubasa/issues). Security: [SECURITY.md](SECURITY.md).
+Questions and talk: <https://t.me/tsubasahub>. Forum, in Chinese: <https://afkinrl.com>. Releases: <https://t.me/tsubasafly>.
+Bugs: [issues](https://github.com/AFK-in-RL/tsubasa/issues). Security: [SECURITY.md](SECURITY.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AFK-in-RL/tsubasa/stats/stars-dark.svg">

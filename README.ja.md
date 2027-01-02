@@ -84,7 +84,7 @@ tsubasa-tun -mode server -tun-addr 10.9.0.1/24 -gateway -fec -streams -multi -li
 
 ## コミュニティ
 
-質問や雑談：<https://t.me/tsubasahub>。リリースのお知らせ：<https://t.me/tsubasafly>。
+質問や雑談：<https://t.me/tsubasahub>。フォーラム（中国語）：<https://afkinrl.com>。リリースのお知らせ：<https://t.me/tsubasafly>。
 不具合：[issues](https://github.com/AFK-in-RL/tsubasa/issues)。セキュリティ：[SECURITY.md](SECURITY.md)（英語）。
 
 <picture>
